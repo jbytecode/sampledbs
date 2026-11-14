@@ -9,7 +9,8 @@
 \usepackage[table]{xcolor}
 \usepackage{tikzsymbols}
 \usepackage{xcolor}
-\usepackage{minted}
+\usepackage{listings}
+\lstset{language=[Visual]Basic}
 \usepackage{natbib}
 \usepackage{tcolorbox}
 
@@ -1123,6 +1124,9 @@ Answer:
 
 \subsection{COUNT}
 
+Counts cells that contain numbers (e.g., =COUNT(A1:A10)). 
+Ignores text, empty cells, and logical values.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1146,6 +1150,28 @@ Answer:
 \end{tcolorbox}
 
 
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} & 5  &   &  &  &  &  \\
+\hline
+ \CE{2} & 7 &  &  &  &  &  \\ 
+\hline
+ \CE{3} & 12 &  &  &  &  &  \\  
+\hline
+ \CE{4} & Hi there! &  &  &  &  &  \\ 
+\hline
+ \CE{5} & =COUNT(A1:A4) &  &  &  &  &  \\ 
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   3
+\end{tcolorbox}
 
 
 
@@ -2628,12 +2654,12 @@ finds it in cell A4, and retrieves the value from the third column of the same r
 \section{Visual Basic for Applications (VBA)}
 
 \subsection{\texttt{times} function}
-\begin{minted}{basic}
+\begin{lstlisting}
 ' This function returns the product of two numbers
 Function times(a, b)
     times = a * b
 End Function
-\end{minted}
+\end{lstlisting}
 
 Usage in Excel:
 \begin{tcolorbox}
@@ -2644,7 +2670,7 @@ Usage in Excel:
 
 
 \subsection{\texttt{factorial} function}
-\begin{minted}{basic}
+\begin{lstlisting}
 Rem This function returns factorial of n
 Function factorial(n)
     Dim result As Long
@@ -2657,7 +2683,7 @@ Function factorial(n)
 
     factorial = result
 End Function
-\end{minted}
+\end{lstlisting}
 
 Usage in Excel:
 
@@ -2668,12 +2694,12 @@ Usage in Excel:
 
 
 \subsection{\texttt{paraboladelta} function}
-\begin{minted}{basic}
+\begin{lstlisting}
 Rem This functions returns delta of a given parabola
 Function paraboladelta(a As Double, b As Double, c As Double) As Double
     paraboladelta = b * b - 4 * a * c
 End Function
-\end{minted}
+\end{lstlisting}
 
 Usage in Excel:
 \begin{tcolorbox}
@@ -2682,7 +2708,7 @@ Usage in Excel:
 
 
 \subsection{\texttt{numberofroots} function}
-\begin{minted}{basic}
+\begin{lstlisting}
 ' This function returns
 ' -> 0, if delta < 0
 ' -> 1, if delta = 0
@@ -2698,7 +2724,7 @@ Function numberofroots(a As Double, b As Double, c As Double) As Integer
         numberofroots = 2
     End If
 End Function
-\end{minted}
+\end{lstlisting}
 
 Usage in Excel:
 
@@ -2709,7 +2735,7 @@ Usage in Excel:
 
 
 \subsection{\texttt{findminimum} function}
-\begin{minted}{basic}
+\begin{lstlisting}
 ' This function returns the minimum of a given range
 Function findminimum(r As Range) As Double
     mymin = 9999999
@@ -2720,7 +2746,7 @@ Function findminimum(r As Range) As Double
     Next
     findminimum = mymin
 End Function
-\end{minted}
+\end{lstlisting}
 
 Usage in Excel:
 
