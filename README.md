@@ -10,6 +10,8 @@
 
 - [SQLite Databases](https://github.com/jbytecode/sampledbs/tree/main/sqlite)
 
+- [Excel Examples](https://github.com/jbytecode/sampledbs/tree/main/excel) ([Excel Formulas (PDF)](https://github.com/jbytecode/sampledbs/blob/main/excel/formula.pdf))
+
 
 ### Animated tools
 
