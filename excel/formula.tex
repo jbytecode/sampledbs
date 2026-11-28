@@ -2640,6 +2640,44 @@ Converts text to uppercase.
    İSTANBUL
 \end{tcolorbox}
 
+\subsection{TRIM}
+Removes leading and trailing spaces from a text and reduces multiple spaces between words to a single space.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & {\verb|  istanbul    university  |}  &  &  &  &  \\
+\hline
+ \CE{2} &  & =TRIM(B1) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   istanbul university
+\end{tcolorbox}
+
+\subsection{PROPER}
+Converts the first letter of each word to uppercase and the remaining letters to lowercase.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & istanBUL uNIVERSITY  &  &  &  &  \\
+\hline
+ \CE{2} &  & =PROPER(B1) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   Istanbul University
+\end{tcolorbox}
+
 
 
 
@@ -2677,6 +2715,25 @@ Joins several text items into one text string.
 
 \begin{tcolorbox}
  İstanbul University
+\end{tcolorbox}
+
+\subsection{REPT}
+Repeats a text a given number of times (\texttt{REPT(text; number\_times)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =REPT("ab"; 3)  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   ababab
 \end{tcolorbox}
 
 
@@ -2826,6 +2883,52 @@ Returns TRUE if the value is not text, otherwise FALSE.
    TRUE
 \end{tcolorbox}
 
+\subsection{TEXT}
+Converts a number or a date to text using a given format (\texttt{TEXT(value; format)}). Format codes such as \texttt{"0.00"} (two decimals) or \texttt{"dd.mm.yyyy"} (date) control the appearance of the result.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & 3.14159  &  &  &  &  \\
+\hline
+ \CE{2} &  & =TEXT(B1; "0.00") &  &  &  &  \\
+\hline 
+ \CE{3} &  & =TEXT(DATE(2025; 12; 1); "dd.mm.yyyy") &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   3.14 \\
+   01.12.2025
+\end{tcolorbox}
+
+\subsection{VALUE}
+Converts a text that represents a number (or a date) to a number. It is the inverse of TEXT.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & ="1453"  &  &  &  &  \\
+\hline
+ \CE{2} &  & =ISNUMBER(B1) &  &  &  &  \\
+\hline 
+ \CE{3} &  & =VALUE(B1) + 1 &  &  &  &  \\
+\hline 
+ \CE{4} &  & =ISNUMBER(VALUE(B1)) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   FALSE \\
+   1454 \\
+   TRUE
+\end{tcolorbox}
 
 \subsection{REPLACE}
 Replaces part of a text, defined by position and length, with another text.
@@ -2847,6 +2950,28 @@ Replaces part of a text, defined by position and length, with another text.
 \begin{tcolorbox}
    İst*bul \\
    İs?l
+\end{tcolorbox}
+
+\subsection{SUBSTITUTE}
+Replaces occurrences of a given text with another text, based on content rather than position (\texttt{SUBSTITUTE(text; old\_text; new\_text; instance)}). If the optional instance number is omitted, all occurrences are replaced. The match is case-sensitive.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & banana  &   &  &  &  \\
+\hline
+ \CE{2} &  & =SUBSTITUTE(B1; "a"; "o") &  &  &  &  \\
+\hline 
+ \CE{3} &  & =SUBSTITUTE(B1; "a"; "o"; 2) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   bonono \\
+   banona
 \end{tcolorbox}
 
 
