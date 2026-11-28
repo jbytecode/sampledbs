@@ -2182,6 +2182,42 @@ Returns a random integer between two given integers (inclusive).
    7
 \end{tcolorbox}
 
+\subsection{NORM.INV}
+Returns the inverse of the normal cumulative distribution for a given probability, mean and standard deviation (\texttt{NORM.INV(probability; mean; standard\_dev)}). Combined with \texttt{RAND()}, it generates normally distributed random numbers.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =NORM.INV(0.975; 0; 1)  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   1.95996398
+\end{tcolorbox}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =NORM.INV(RAND(); 50; 10)  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   // A random number from a normal distribution with mean 50 and standard deviation 10, e.g. \\
+   43.8721
+\end{tcolorbox}
+
 
 
 \section{Date and Time Functions}
