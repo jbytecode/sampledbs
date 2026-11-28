@@ -1,6 +1,6 @@
 # Python Examples
 
-Python scripts at the top level cover basics and numerical methods (`arrays.py`, `dictionaries.py`, `sets.py`, `memoize.py`, `bisection.py`, `secant.py`, `newton-rhapson.py`, `heron.py`, `collatz.py`, `simple-ols.py`, `yahoo-finance.py`, ...).
+Python scripts at the top level cover basics and numerical methods (`arrays.py`, `dictionaries.py`, `sets.py`, `memoize.py`, `bisection.py`, `secant.py`, `newton-rhapson.py`, `heron.py`, `collatz.py`, `dollars.py` (random dollar-giving simulation), `simple-ols.py`, `yahoo-finance.py`, ...).
 
 | Folder | Topic |
 |--------|-------|
