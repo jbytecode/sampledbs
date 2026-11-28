@@ -50,6 +50,8 @@
 \section{Rounding Functions}
 
 \subsection{ROUND}
+Rounds a number to a given number of digits (\texttt{ROUND(number; digits)}).
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -84,6 +86,8 @@
 
 
 \subsection{ROUNDUP}
+Rounds a number up, away from zero, to a given number of digits.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -123,6 +127,8 @@
 
 
 \subsection{ROUNDDOWN}
+Rounds a number down, toward zero, to a given number of digits.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -160,6 +166,8 @@
 
 
 \subsection{INT}
+Rounds a number down to the nearest integer.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -181,6 +189,8 @@
 \section{Mathematical Functions}
 
 \subsection{SIGN}
+Returns 1 for a positive number, 0 for zero and -1 for a negative number.
+
 
 \begin{table}[H]
 \centering
@@ -233,6 +243,8 @@
 
 
 \subsection{ABS}
+Returns the absolute value of a number.
+
 
 \begin{table}[H]
 \centering
@@ -271,6 +283,8 @@
 
 
 \subsection{POWER}
+Raises a number to a power (\texttt{POWER(base; exponent)}).
+
 
 
 \begin{table}[H]
@@ -309,6 +323,8 @@
 
 
 \subsection{LOG}
+Returns the logarithm of a number to a given base (\texttt{LOG(number; base)}).
+
 
 \begin{table}[H]
 \centering
@@ -345,6 +361,8 @@
 
 
 \subsection{LN}
+Returns the natural logarithm (base $e$) of a number.
+
 
 \begin{table}[H]
 \centering
@@ -383,6 +401,8 @@
 
 
 \subsection{LOG10}
+Returns the base-10 logarithm of a number.
+
 
 \begin{table}[H]
 \centering
@@ -403,6 +423,8 @@
 
 
 \subsection{EXP}
+Returns $e$ raised to the power of a given number.
+
 
 $$
 EXP(x) = e^x 
@@ -444,6 +466,8 @@ $$
 
 
 \subsection{SQRT}
+Returns the positive square root of a number.
+
 
 \begin{table}[H]
 \centering
@@ -465,6 +489,8 @@ $$
 
 
 \subsection{PI}
+Returns the value of the constant $\pi$ (3.14159265358979).
+
 
 
 \begin{table}[H]
@@ -487,6 +513,8 @@ $$
 
 
 \subsection{SIN}
+Returns the sine of an angle given in radians.
+
 
 
 \begin{table}[H]
@@ -509,6 +537,8 @@ $$
 
 
 \subsection{COS}
+Returns the cosine of an angle given in radians.
+
 
 
 \begin{table}[H]
@@ -530,6 +560,8 @@ $$
 
 
 \subsection{RADIANS}
+Converts degrees to radians.
+
 
 \begin{table}[H]
 \centering
@@ -551,6 +583,8 @@ $$
 
 
 \subsection{DEGREES}
+Converts radians to degrees.
+
 
 \begin{table}[H]
 \centering
@@ -574,6 +608,8 @@ $$
 
 
 \subsection{ISNUMBER}
+Returns TRUE if the value is a number, otherwise FALSE.
+
 
 
 \begin{table}[H]
@@ -617,6 +653,8 @@ $$
 
 
 \subsection{ISEVEN}
+Returns TRUE if the number is even, otherwise FALSE.
+
 
 
 
@@ -659,6 +697,8 @@ $$
 
 
 \subsection{ISODD}
+Returns TRUE if the number is odd, otherwise FALSE.
+
 
 
 
@@ -700,6 +740,8 @@ $$
 
 
 \subsection{ISBLANK}
+Returns TRUE if the referenced cell is empty, otherwise FALSE.
+
 
 \begin{table}[H]
 \centering
@@ -737,6 +779,8 @@ $$
 
 
 \subsection{ISERROR}
+Returns TRUE if the value is any error value (e.g. \#DIV/0!, \#VALUE!), otherwise FALSE.
+
 
 \begin{table}[H]
 \centering
@@ -776,6 +820,8 @@ $$
 
 
 \subsection{BASE}
+Converts a number into text in the given base (radix), e.g. binary or hexadecimal.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -799,6 +845,8 @@ $$
 
 
 \subsection{MOD}
+Returns the remainder after a number is divided by a divisor.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -822,6 +870,8 @@ $$
 
 
 \subsection{ROMAN}
+Converts an Arabic number to a Roman numeral, as text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -898,6 +948,7 @@ Answer:
 \section{Statistical Functions}
 
 \subsection{MIN}
+Returns the smallest value in a set of numbers.
 
 \begin{table}[H]
 \centering
@@ -925,6 +976,8 @@ Answer:
 
 
 \subsection{MAX}
+Returns the largest value in a set of numbers.
+
 
 \begin{table}[H]
 \centering
@@ -954,6 +1007,8 @@ Answer:
 
 
 \subsection{VAR}
+Estimates the sample variance of a set of numbers.
+
 
 \begin{table}[H]
 \centering
@@ -980,6 +1035,8 @@ Answer:
 
 
 \subsection{STDEV}
+Estimates the sample standard deviation of a set of numbers.
+
 
 \begin{table}[H]
 \centering
@@ -1007,6 +1064,8 @@ Answer:
 
 
 \subsection{SUM}
+Adds all the numbers in a range of cells.
+
 
 \begin{table}[H]
 \centering
@@ -1038,6 +1097,8 @@ Answer:
 
 
 \subsection{PRODUCT}
+Multiplies all the numbers given as arguments.
+
 
 \begin{table}[H]
 \centering
@@ -1066,6 +1127,8 @@ Answer:
 
 
 \subsection{SUMPRODUCT}
+Multiplies corresponding elements of the given ranges and returns the sum of the products.
+
 
 \begin{table}[H]
 \centering
@@ -1094,6 +1157,8 @@ Answer:
 
 
 \subsection{AVERAGE}
+Returns the arithmetic mean of the arguments.
+
 
 \begin{table}[H]
 \centering
@@ -1259,6 +1324,8 @@ Number of cells in a given range that satisfy a given condition.
 \end{tcolorbox}
 
 \subsection{MEDIAN}
+Returns the median, the middle value of a sorted set of numbers.
+
 
 \begin{table}[H]
 \centering
@@ -1284,6 +1351,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{PERCENTILE}
+Returns the k-th percentile of the values in a range, where k is between 0 and 1.
+
 
 \begin{table}[H]
 \centering
@@ -1416,6 +1485,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{QUARTILE}
+Returns the quartile (0 = minimum, 1, 2 = median, 3, 4 = maximum) of a data set.
+
 
 
 \begin{table}[H]
@@ -1556,6 +1627,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{SKEW}
+Returns the skewness of a distribution, i.e. the degree of asymmetry around its mean.
+
 
 
 \begin{table}[H]
@@ -1618,6 +1691,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{CORREL}
+Returns the Pearson correlation coefficient between two data sets.
+
 
 \begin{table}[H]
 \centering
@@ -1676,6 +1751,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{FACT}
+Returns the factorial of a non-negative integer.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1695,6 +1772,8 @@ Number of cells in a given range that satisfy a given condition.
 
 
 \subsection{COMBIN}
+Returns the number of combinations of $k$ items chosen from $n$ items (\texttt{COMBIN(n; k)}).
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1718,6 +1797,8 @@ $$
 
 
 \subsection{SUMSQ}
+Returns the sum of the squares of the arguments.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1746,6 +1827,8 @@ $$
 \section{Logical Functions}
 
 \subsection{AND}
+Returns TRUE if all arguments are TRUE.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1776,6 +1859,8 @@ $$
 
 
 \subsection{OR}
+Returns TRUE if at least one argument is TRUE.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1805,6 +1890,8 @@ $$
 
 
 \subsection{NOT}
+Reverses a logical value: TRUE becomes FALSE and vice versa.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1836,6 +1923,8 @@ $$
 
 
 \subsection{XOR}
+Returns TRUE if an odd number of the arguments are TRUE (exclusive OR).
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -1868,6 +1957,8 @@ $$
 
 
 \subsection{IF}
+Returns one value if a condition is TRUE and another if it is FALSE (\texttt{IF(condition; value\_if\_true; value\_if\_false)}).
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2023,6 +2114,8 @@ Write an IF statement to return the following:
 
 
 \subsection{IFERROR}
+Returns a specified value if the expression results in an error, otherwise the expression's result.
+
 
 \begin{table}[H]
 \centering
@@ -2045,6 +2138,8 @@ Write an IF statement to return the following:
 
 \section{Random Numbers}
 \subsection{RAND}
+Returns a random number greater than or equal to 0 and less than 1; it is recalculated on every change.
+
 
 \begin{table}[H]
 \centering
@@ -2066,6 +2161,8 @@ Write an IF statement to return the following:
 
 
 \subsection{RANDBETWEEN}
+Returns a random integer between two given integers (inclusive).
+
 
 \begin{table}[H]
 \centering
@@ -2090,6 +2187,8 @@ Write an IF statement to return the following:
 \section{Date and Time Functions}
 
 \subsection{NOW}
+Returns the current date and time.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2110,6 +2209,8 @@ Write an IF statement to return the following:
 
 
 \subsection{YEAR}
+Returns the year of a date.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2131,6 +2232,8 @@ Write an IF statement to return the following:
 
 
 \subsection{MONTH}
+Returns the month of a date as a number from 1 to 12.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2152,6 +2255,8 @@ Write an IF statement to return the following:
 
 
 \subsection{DAY}
+Returns the day of the month of a date as a number from 1 to 31.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2173,6 +2278,8 @@ Write an IF statement to return the following:
 
 
 \subsection{HOUR}
+Returns the hour of a time value as a number from 0 to 23.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2194,6 +2301,8 @@ Write an IF statement to return the following:
 
 
 \subsection{MINUTE}
+Returns the minute of a time value as a number from 0 to 59.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2213,6 +2322,8 @@ Write an IF statement to return the following:
 
 
 \subsection{SECOND}
+Returns the second of a time value as a number from 0 to 59.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2236,6 +2347,8 @@ Write an IF statement to return the following:
 
 
 \subsection{CHAR}
+Returns the character corresponding to a given character code number.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2255,6 +2368,8 @@ Write an IF statement to return the following:
 
 
 \subsection{CODE}
+Returns the numeric code of the first character of a text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2275,6 +2390,8 @@ Write an IF statement to return the following:
 
 
 \subsection{UNICODE}
+Returns the Unicode code point of the first character of a text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2294,6 +2411,8 @@ Write an IF statement to return the following:
 
 
 \subsection{UNICHAR}
+Returns the character corresponding to a given Unicode code point.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2313,6 +2432,8 @@ Output:   \dSmiley
 
 
 \subsection{LOWER}
+Converts text to lowercase.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2332,6 +2453,8 @@ Output:   \dSmiley
 
 
 \subsection{UPPER}
+Converts text to uppercase.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2352,6 +2475,8 @@ Output:   \dSmiley
 
 
 \subsection{CONCATENATE}
+Joins several text items into one text string.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2389,6 +2514,8 @@ Output:   \dSmiley
 
 
 \subsection{LEFT}
+Returns the given number of characters from the start of a text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2410,6 +2537,8 @@ Output:   \dSmiley
 
 
 \subsection{RIGHT}
+Returns the given number of characters from the end of a text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2430,6 +2559,8 @@ Output:   \dSmiley
 
 
 \subsection{MID}
+Returns a given number of characters from a text, starting at a specified position.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2453,6 +2584,8 @@ Output:   \dSmiley
 
 
 \subsection{LEN}
+Returns the number of characters in a text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2476,6 +2609,8 @@ Output:   \dSmiley
 
 
 \subsection{ISTEXT}
+Returns TRUE if the value is text, otherwise FALSE.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2501,6 +2636,8 @@ Output:   \dSmiley
 
 
 \subsection{ISNONTEXT}
+Returns TRUE if the value is not text, otherwise FALSE.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2522,6 +2659,8 @@ Output:   \dSmiley
 
 
 \subsection{REPLACE}
+Replaces part of a text, defined by position and length, with another text.
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2544,6 +2683,8 @@ Output:   \dSmiley
 
 
 \subsection{SEARCH}
+Returns the position at which a text first occurs within another text (case-insensitive).
+
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|c|c|c|}
@@ -2573,6 +2714,8 @@ Output:   \dSmiley
 
 
 \subsection{VLOOKUP}
+Searches for a value in the first column of a table and returns a value from the same row in a given column.
+
 
 Basic Usage:
 
