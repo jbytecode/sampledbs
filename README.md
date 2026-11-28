@@ -1,16 +1,29 @@
 ### A repo for the **Information Technologies** and the **Computer Programming** courses. Basic and minimal examples are hosted. Examples show fundamental use of the languages and their packages. 
 
-- [C Examples](https://github.com/jbytecode/sampledbs/tree/main/csx/C)
+### Programming Examples
 
-- [Python Examples](https://github.com/jbytecode/sampledbs/tree/main/csx/python)
+- [C Examples](csx/C)
+- [Python Examples](csx/python)
+- [Julia Examples](csx/julia)
+- [JavaScript Examples](csx/javascript)
+- [Online C Compilers](csx/compilers.md)
+- [Weekly Subjects](csx/subjects-by-weeks)
+- [CS50x Course Video Links (PDF)](<csx/CS50xKodluyoruz Ders Video Linkleri.pdf>)
 
-- [Julia Examples](https://github.com/jbytecode/sampledbs/tree/main/csx/julia)
+### Data
 
-- [JavaScript Examples](https://github.com/jbytecode/sampledbs/tree/main/csx/javascript)
+- [SQLite Databases](sqlite)
 
-- [SQLite Databases](https://github.com/jbytecode/sampledbs/tree/main/sqlite)
+### Office & Documents
 
-- [Excel Examples](https://github.com/jbytecode/sampledbs/tree/main/excel) ([Excel Formulas (PDF)](https://github.com/jbytecode/sampledbs/blob/main/excel/formula.pdf))
+- [Excel Examples](excel) - [Function list](excel/excel.md), [Formulas (PDF)](excel/formula.pdf)
+- [Writing (LaTeX, Beamer, Markdown)](writing)
+
+### Notes
+
+- [Algorithms](algorithm/algorithm.md)
+- [Windows CMD Commands](os/cmd.md)
+- [Online Operating System Emulators](os/emulators.md)
 
 
 ### Animated tools
