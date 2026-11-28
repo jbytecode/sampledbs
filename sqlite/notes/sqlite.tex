@@ -92,6 +92,10 @@ Maria Larsson & Owner & Sweden & Bräcke \\
 \section{SELECT}
 
 \subsection{Basic Select}
+
+Description: Selects the company name, contact name, and city columns from the 
+Customers table and returns only the first 5 rows.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, City FROM Customers LIMIT 5;
 \end{verbatim}\index{SELECT}
@@ -112,6 +116,9 @@ Berglunds snabbköp	& Christina Berglund	& Luleå \\
 
 
 \subsection{Renaming Columns (Fields) by AS}
+
+Description: Selects the product name and unit price of the first 5 products 
+using the original column names.
 
 \begin{verbatim}
 SELECT 
@@ -135,6 +142,9 @@ Chef Anton's Gumbo Mix	& 21.35 \\
 \end{tabular}
 \end{table}
 
+
+Description: Runs the same query as above, but renames the \texttt{ProductName} and 
+\texttt{UnitPrice} columns to \texttt{Name} and \texttt{Price} in the output using \texttt{AS}.
 
 \begin{verbatim}
 SELECT 
@@ -161,6 +171,10 @@ Chef Anton's Gumbo Mix	& 21.35 \\
 
 
 \subsection{Filter by City}
+
+Description: Selects the customers located in Berlin by filtering the rows 
+with a \texttt{WHERE} condition on the \texttt{City} column.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, City FROM Customers 
 WHERE City = 'Berlin'
@@ -180,6 +194,10 @@ Alfreds Futterkiste	& Maria Anders	& Berlin \\
 
 
 \subsection{Filter by Country and Order by Company Name}
+
+Description: Selects the customers from the UK and sorts them by company name 
+in descending order (Z to A), returning the first 5 rows.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, City, Country FROM Customers 
 WHERE Country = 'UK'
@@ -204,6 +222,10 @@ Consolidated Holdings	& Elizabeth Brown	& London	& UK \\
 
 
 \subsection{Filter by Country and Order by City and Country}
+
+Description: Selects the customers from the UK or Germany using \texttt{IN}, 
+sorts them by country and then by city in ascending order, and returns the first 15 rows.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, City, Country FROM Customers 
 WHERE Country IN ('UK', 'Germany')
@@ -239,6 +261,9 @@ Consolidated Holdings	& Elizabeth Brown	& London	& UK \\
 
 \subsection{Filter by Phone Number}
 
+Description: Selects the customers whose phone numbers start with '(91)' using 
+the \texttt{LIKE} operator and the \texttt{\%} wildcard.
+
 \begin{verbatim}
 SELECT CompanyName, Phone 
 FROM Customers 
@@ -259,6 +284,10 @@ Romero y tomillo	& (91) 745 6200 \\
 \end{table}
 
 \subsection{Filter by Phone Number Ending with 82}
+
+Description: Selects the customers whose phone numbers end with '82'. 
+The wildcard \texttt{\%} placed at the beginning matches any leading characters.
+
 \begin{verbatim}
 SELECT CompanyName, Phone 
 FROM Customers 
@@ -283,6 +312,10 @@ Gourmet Lanchonetes	& (11) 555-9482 \\
 
 
 \subsection{Filter by Phone Number Containing Hyphen}
+
+Description: Selects the customers whose phone numbers contain a hyphen anywhere 
+in the value, using \texttt{\%} wildcards on both sides of the hyphen.
+
 \begin{verbatim}
 SELECT CompanyName, Phone 
 FROM Customers 
@@ -306,6 +339,10 @@ Berglunds snabbköp	& 0921-12 34 65 \\
 
 
 \subsection{Filter by Fax Number Null (Empty)}
+
+Description: Selects the customers that have no fax number, i.e., the \texttt{Fax} 
+column is empty (\texttt{NULL}). Note that \texttt{IS NULL} must be used instead of \texttt{= NULL}.
+
 \begin{verbatim}
 SELECT CompanyName, Fax 
 FROM Customers 
@@ -328,6 +365,10 @@ Familia Arquibaldo	& \\
 \end{table}
 
 \subsection{Filter by Fax Number Not Null (Not Empty)}
+
+Description: Selects the customers that have a fax number, i.e., the \texttt{Fax} 
+column is not \texttt{NULL}.
+
 \begin{verbatim}
 SELECT CompanyName, Fax 
 FROM Customers 
@@ -353,6 +394,10 @@ Blauer See Delikatessen	& 0621-08924 \\
 
 
 \subsection{Products in Stock Ordered by Price}
+
+Description: Selects the products that have at least one unit in stock and sorts 
+them by unit price from the cheapest to the most expensive, returning the first 5 rows.
+
 \begin{verbatim}
 SELECT ProductName, UnitPrice, UnitsInStock 
 FROM Products 
@@ -380,6 +425,10 @@ Tourtière	& 7.45	& 21 \\
 
 
 \subsection{Products Out of Stock}
+
+Description: Selects the products whose stock is zero, i.e., the products that 
+are currently out of stock.
+
 \begin{verbatim}
 SELECT ProductName, UnitPrice, UnitsInStock 
 FROM Products 
@@ -404,6 +453,10 @@ Perth Pasties	& 32.8	& 0 \\
 
 
 \subsection{Products and Their Suppliers}
+
+Description: Lists the product names together with the ID of the supplier of each 
+product. Supplier names are not available in this table, so only the \texttt{SupplierID} is shown.
+
 \begin{verbatim}
 SELECT ProductName, SupplierID 
 FROM Products 
@@ -426,6 +479,10 @@ Chef Anton's Gumbo Mix	& 2 \\
 \end{table}
 
 \subsection{Suppliers with Specific IDs}
+
+Description: Selects the suppliers with supplier IDs 1 and 2 to see the company 
+and contact names behind the supplier IDs seen in the previous example.
+
 \begin{verbatim}
 SELECT SupplierID, CompanyName, ContactName 
 FROM Suppliers
@@ -447,6 +504,10 @@ SupplierID	& CompanyName	& ContactName \\
 
 
 \subsection{Products and Their Suppliers - Inner Join}
+
+Description: Combines the Products and Suppliers tables with an \texttt{INNER JOIN} 
+on the \texttt{SupplierID} column, so each product is listed with the company name of its supplier.
+
 \begin{verbatim}
 SELECT Products.ProductName, Suppliers.CompanyName
 FROM Products
@@ -471,6 +532,10 @@ Chef Anton's Gumbo Mix	& New Orleans Cajun Delights \\
 
 
 \subsection{Products and Their Categories - Inner Join}
+
+Description: Combines the Products and Categories tables with an \texttt{INNER JOIN} 
+on the \texttt{CategoryID} column, so each product is listed with the name of its category.
+
 \begin{verbatim}
 SELECT 
 Products.ProductName, Categories.CategoryName FROM Products  
@@ -501,6 +566,10 @@ Ikura	& Seafood \\
 \end{table}
 
 \subsection{Products with Unit Price Between 10 and 15}
+
+Description: Selects the products whose unit price is greater than 10 and less than 15 
+by combining two conditions with \texttt{AND}, sorted by unit price in ascending order.
+
 \begin{verbatim}
 SELECT ProductID, ProductName, UnitPrice 
 FROM Products 
@@ -526,6 +595,10 @@ ProductID	& ProductName	& UnitPrice \\
 
 
 \subsection{Orders Shipped to Belgium}
+
+Description: Selects the shipping address, city, and country of the first 10 orders 
+that were shipped to Belgium.
+
 \begin{verbatim}
 SELECT 
 OrderID, ShipAddress, ShipCity, ShipCountry 
@@ -559,6 +632,9 @@ OrderID	& ShipAddress	& ShipCity	& ShipCountry \\
 
 \subsection{OR}
 
+Description: Selects the customers located in Madrid or Portland. A row is returned 
+if at least one of the conditions combined with \texttt{OR} is true. The results are sorted by city.
+
 \begin{verbatim}
 SELECT CompanyName, City from Customers 
 WHERE 
@@ -586,6 +662,9 @@ The Big Cheese	& Portland \\
 
 \subsection{Summary Statistics}
 
+Description: Lists all columns of the order lines (rows of the OrderDetails table) 
+that belong to the order with ID 10248.
+
 \begin{verbatim}
 SELECT * FROM OrderDetails
 WHERE 
@@ -605,6 +684,10 @@ OrderID	& ProductID	& UnitPrice	& Quantity	& Discount \\
 \end{table}
 
 
+Description: Calculates the total quantity of all items in the order with ID 10248 
+using \texttt{SUM}. Since no \texttt{GROUP BY} is used, the whole order is summarized in a single row 
+(10 + 12 + 5 = 27), and the displayed \texttt{ProductID} is just one of the rows.
+
 \begin{verbatim}
 SELECT ProductID, SUM(Quantity) 
 FROM OrderDetails
@@ -622,6 +705,9 @@ ProductID	& SUM(Quantity) \\
 \end{tabular}
 \end{table}
 
+
+Description: Calculates the total quantity sold for each product by grouping the 
+order lines by \texttt{ProductID} with \texttt{GROUP BY}. One row is returned per product.
 
 \begin{verbatim}
 SELECT ProductID, SUM(Quantity) 
@@ -650,6 +736,8 @@ ProductID	& SUM(Quantity) \\
 
 \subsubsection{Maximum Unit Price of Products}
 
+Description: Finds the highest unit price among all products using the \texttt{max} aggregate function.
+
 \begin{verbatim}
 SELECT max(UnitPrice)
 FROM Products;
@@ -667,6 +755,9 @@ max(UnitPrice) \\
 
 
 \subsubsection{Minimum and Maximum Prices of Products in Stock}
+
+Description: Finds the lowest and the highest unit prices among the products 
+that have at least one unit in stock, using \texttt{min} and \texttt{max}.
 
 \begin{verbatim}
 SELECT min(UnitPrice), max(UnitPrice)
@@ -687,6 +778,9 @@ min(UnitPrice)	& max(UnitPrice) \\
 
 \subsubsection{Average Unit Price of Products in Stock}
 
+Description: Calculates the average unit price of the products that have at least 
+one unit in stock using the \texttt{avg} function, and names the result column \texttt{Average}.
+
 \begin{verbatim}
 SELECT avg(UnitPrice) as 'Average'
 FROM Products
@@ -705,6 +799,9 @@ Average \\
 
 \noindent Outputs the same:
 
+Description: Calculates the same average manually by dividing the sum of the unit prices 
+by the number of the unit prices.
+
 \begin{verbatim}
 SELECT sum(UnitPrice)/count(UnitPrice) as 'Average'
 FROM Products
@@ -713,6 +810,9 @@ WHERE UnitsInStock > 0;
 
 
 \subsubsection{Count of Products in Stock}
+
+Description: Calculates the total number of units in stock over all products by 
+summing the \texttt{UnitsInStock} column with \texttt{SUM}.
 
 \begin{verbatim}
 SELECT sum(UnitsInStock)
@@ -732,6 +832,10 @@ sum(UnitsInStock) \\
 
 
 \subsubsection{Distinct Countries of Orders}
+
+Description: Lists the unique countries that orders were shipped to. 
+\texttt{DISTINCT} removes the duplicate values.
+
 \begin{verbatim}
 SELECT 
 DISTINCT(ShipCountry)
@@ -765,6 +869,8 @@ Canada \\
 \end{table}
 
 \subsubsection{Distinct Countries of Customers}
+
+Description: Lists the unique countries in which the customers are located.
 
 \begin{verbatim}
 SELECT 
@@ -805,6 +911,9 @@ Poland \\
 
 \subsection{Regions Table}
 
+Description: Selects all columns and all rows of the Regions table 
+(\texttt{*} means all columns).
+
 \begin{verbatim}
 SELECT * FROM Regions;
 \end{verbatim}\index{SELECT}
@@ -823,6 +932,9 @@ RegionID	& RegionDescription \\
 \end{tabular}
 \end{table}
 
+
+Description: Selects the regions whose ID is less than 3 and sorts them by 
+region description in descending order.
 
 \begin{verbatim}
 SELECT * FROM Regions
@@ -852,6 +964,9 @@ For example \texttt{SUBSTR('Hello, World!', 1, 5)} would return 'Hello', as it s
 For example \texttt{SUBSTR('Hello, World!', 8, 5)} would return 'World', as it starts at position 8 and extracts 5 characters.
 For example \texttt{SUBSTR('Hello, World!', 8, 6)} would return 'World!', as it starts at position 8 and extracts 6 characters.
 
+Description: Selects the customers whose company name starts with 'Co', i.e., 
+the 2 characters starting from position 1 are equal to 'Co'.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, Address, Country 
 FROM Customers 
@@ -873,6 +988,9 @@ Consolidated Holdings	& Elizabeth Brown	& Berkeley Gardens 12  Brewery	& UK \\
 
 
 
+Description: Selects the customers whose contact name has 'ed' at positions 2 and 3, 
+e.g., 'Pedro Afonso'.
+
 \begin{verbatim}
 SELECT CompanyName, ContactName, Address, Country 
 FROM Customers 
@@ -890,6 +1008,9 @@ Comércio Mineiro	& Pedro Afonso	& Av. dos Lusíadas, 23	& Brazil \\
 \end{tabular}
 \end{table}
 
+
+Description: Selects the customers whose country has 'zil' as the 3 characters 
+starting from position 4, e.g., 'Brazil'.
 
 \begin{verbatim}
 SELECT CompanyName, ContactName, Address, Country 
@@ -916,6 +1037,9 @@ Que Delícia	& Bernardo Batista	& Rua da Panificadora, 12	& Brazil \\
 
 \section{The STRFTIME Function}
 
+Description: Selects the order ID, customer ID, and order date of the first 5 orders. 
+This query shows the format of the date values before \texttt{STRFTIME} is applied.
+
 \begin{verbatim}
 SELECT OrderID, CustomerID, OrderDate 
 FROM Orders
@@ -938,6 +1062,9 @@ OrderID	& CustomerID	& OrderDate \\
 \end{table}
 
 \subsection{Extract Year from OrderDate}
+
+Description: Extracts the year part of the order date using \texttt{strftime} with the 
+\texttt{\%Y} format and shows it in a new column named \texttt{Year}.
 
 \begin{verbatim}
 SELECT 
@@ -963,6 +1090,9 @@ OrderID	& CustomerID	& OrderDate	& Year \\
 
 
 \subsection{Extract Month from OrderDate}
+
+Description: Extracts the month part of the order date using \texttt{strftime} with the 
+\texttt{\%m} format and shows it in a new column named \texttt{Month}.
 
 \begin{verbatim}
 SELECT 
@@ -990,6 +1120,9 @@ OrderID	& CustomerID	& OrderDate	& Month \\
 
 \subsection{Extract Day from OrderDate}
 
+Description: Extracts the day part of the order date using \texttt{strftime} with the 
+\texttt{\%d} format and shows it in a new column named \texttt{Day}.
+
 \begin{verbatim}
 SELECT 
 OrderID, CustomerID, 
@@ -1014,6 +1147,9 @@ OrderID	& CustomerID	& OrderDate	& Day \\
 
 
 \section{The LENGTH Function}
+
+Description: Selects the products whose names are longer than 30 characters. 
+\texttt{LENGTH} returns the number of characters in a string.
 
 \begin{verbatim}
 SELECT 
@@ -1040,6 +1176,9 @@ Original Frankfurter grüne Soße	& 13 \\
 
 
 \section{LOWER and UPPER Functions}
+
+Description: Converts the names of the products longer than 30 characters to lower case 
+(column \texttt{L}) and upper case (column \texttt{U}) using \texttt{LOWER} and \texttt{UPPER}.
 
 \begin{verbatim}
 SELECT 
@@ -1071,6 +1210,10 @@ original frankfurter grüne soße	& ORIGINAL FRANKFURTER GRüNE SOßE &	13 \\
 
 \section{LTRIM, RTRIM, and TRIM Functions}
 
+Description: Applies \texttt{LTRIM}, \texttt{RTRIM}, and \texttt{TRIM} to the same text 
+that has spaces on both sides and shows the three results in separate columns. 
+\texttt{LIMIT 1} is used to return a single row.
+
 \begin{verbatim}
 SELECT 
 LTRIM('    Text  ') as 'L',
@@ -1101,6 +1244,9 @@ Text & Text & Text \\
 
 
 \section{The INSTR Function}
+
+Description: Selects the products whose names contain the text 'ea'. 
+\texttt{INSTR} returns the position of the text, or 0 if it is not found.
 
 \begin{verbatim}
 SELECT 
@@ -1229,6 +1375,10 @@ DROP TABLE IF EXISTS Products;
 
 
 \section{CASE - WHEN}
+
+Description: Classifies each product by its unit price into 'Low Price' (20 or less), 
+'Moderate' (above 20 up to 40), or 'High Price' (above 40) using \texttt{CASE WHEN}, 
+and shows the label in the \texttt{Price Description} column.
 
 \begin{verbatim}
 SELECT 
