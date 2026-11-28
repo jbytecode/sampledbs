@@ -2241,6 +2241,63 @@ Returns the current date and time.
    01/12/25 08:10 PM
 \end{tcolorbox}
 
+\subsection{TODAY}
+Returns the current date, without the time part.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =TODAY()  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   01/12/25
+\end{tcolorbox}
+
+\subsection{DATE}
+Builds a date from a year, a month and a day (\texttt{DATE(year; month; day)}). It is the inverse of YEAR, MONTH and DAY.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =DATE(2025; 12; 1)  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   01/12/25
+\end{tcolorbox}
+
+\subsection{TIME}
+Builds a time of day from an hour, a minute and a second (\texttt{TIME(hour; minute; second)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & =TIME(20; 10; 50)  &  &  &  &  \\
+\hline
+ \CE{2} &  &  &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   08:10:50 PM
+\end{tcolorbox}
+
 
 
 
@@ -2374,6 +2431,82 @@ Returns the second of a time value as a number from 0 to 59.
 
 \begin{tcolorbox}
    50
+\end{tcolorbox}
+
+\subsection{WEEKDAY}
+Returns the day of the week of a date as a number. With the second argument 2, Monday is 1 and Sunday is 7 (\texttt{WEEKDAY(date; 2)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & 01/12/25  &  &  &  &  \\
+\hline
+ \CE{2} &  & =WEEKDAY(B1; 2) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   1
+\end{tcolorbox}
+
+\subsection{DATEDIF}
+Returns the difference between two dates in complete years (\texttt{"Y"}), months (\texttt{"M"}) or days (\texttt{"D"}) (\texttt{DATEDIF(start; end; unit)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & 15/01/20  & 01/12/25 &  &  &  \\
+\hline
+ \CE{2} &  & =DATEDIF(B1; C1; "Y") &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   5
+\end{tcolorbox}
+
+\subsection{EDATE}
+Returns the date that is a given number of months before or after a start date (\texttt{EDATE(start; months)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & 01/12/25  &  &  &  &  \\
+\hline
+ \CE{2} &  & =EDATE(B1; 2) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   01/02/26
+\end{tcolorbox}
+
+\subsection{EOMONTH}
+Returns the last day of the month that is a given number of months before or after a start date (\texttt{EOMONTH(start; months)}).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+   \CE{ } & \CE{A} & \CE{B} & \CE{C} & \CE{D} & \CE{E} & \CE{F}  \\
+\hline
+ \CE{1} &  & 01/12/25  &  &  &  &  \\
+\hline
+ \CE{2} &  & =EOMONTH(B1; 0) &  &  &  &  \\
+\end{tabular}
+\end{table}
+
+\begin{tcolorbox}
+   31/12/25
 \end{tcolorbox}
 
 
